@@ -6,12 +6,14 @@
 | ------- |
 | [0001-two-sum](https://github.com/Shravani-77287/leetcode-solutions/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shravani-77287/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0217-contains-duplicate](https://github.com/Shravani-77287/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/Shravani-77287/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0704-binary-search](https://github.com/Shravani-77287/leetcode-solutions/tree/master/0704-binary-search) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Shravani-77287/leetcode-solutions/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/Shravani-77287/leetcode-solutions/tree/master/0217-contains-duplicate) |
 ## Two Pointers
 |  |
 | ------- |
@@ -21,4 +23,8 @@
 |  |
 | ------- |
 | [0704-binary-search](https://github.com/Shravani-77287/leetcode-solutions/tree/master/0704-binary-search) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/Shravani-77287/leetcode-solutions/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
