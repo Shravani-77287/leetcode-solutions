@@ -22,6 +22,7 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shravani-77287/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0283-move-zeroes](https://github.com/Shravani-77287/leetcode-solutions/tree/master/0283-move-zeroes) |
+| [0344-reverse-string](https://github.com/Shravani-77287/leetcode-solutions/tree/master/0344-reverse-string) |
 ## Binary Search
 |  |
 | ------- |
@@ -47,4 +48,8 @@
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Shravani-77287/leetcode-solutions/tree/master/0136-single-number) |
+## String
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/Shravani-77287/leetcode-solutions/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
